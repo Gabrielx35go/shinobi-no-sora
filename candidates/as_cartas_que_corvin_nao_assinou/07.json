@@ -1,0 +1,12 @@
+{
+  "id": "as_cartas_que_corvin_nao_assinou/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : Sei disso porque escrevi algumas.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 122.52,
+  "sha256": "9d1c471be6ff49a58c71a58085744a49fd9a5910b13c9a02918e80ff4b730196",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : Sei disso porque escrevi algumas.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper, alternate composition isolated subject",
+  "fingerprint": "6c6624644bdbdacc",
+  "attempt": 3
+}
