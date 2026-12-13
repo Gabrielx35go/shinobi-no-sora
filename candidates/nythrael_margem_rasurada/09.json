@@ -1,0 +1,12 @@
+{
+  "id": "nythrael_margem_rasurada/09",
+  "scene": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: No arquivo de Vesperra, sob a palavra \"terminado\", Odalie viu a ponta de outra letra: termo ou temor. A c\u00f3pia do litoral escreve que Nythrael aceitou o selo por uma\u2026. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 39.17,
+  "sha256": "3f749c6016e59fbbeb7d47e6c25b2f158f8fa40890cc5997177c37d44a83b6b6",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: No arquivo de Vesperra, sob a palavra \"terminado\", Odalie viu a ponta de outra letra: termo ou temor. A c\u00f3pia do litoral escreve que Nythrael aceitou o selo por uma\u2026. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "4868326e4e9a98ec",
+  "attempt": 1
+}
