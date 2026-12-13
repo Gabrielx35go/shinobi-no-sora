@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/08",
+  "scene": "small suspended stones above an open hand",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 110.02,
+  "sha256": "c3cd1f6316e8d2643865868f65a0d4bcbfbe3c6f72bac4c0f45dc133f3fbf0a0",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "small suspended stones above an open hand, narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "6c662161c199d8c6",
+  "attempt": 1
+}
