@@ -1,0 +1,12 @@
+{
+  "id": "manual_da_ponte/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: Conte as t\u00e1buas frouxas e examine a pedra de apoio depois da chuva; se as duas mudaram, feche a ponte e avise onde ainda se pode escolher a balsa. Reabra s\u00f3 depois de\u2026. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.18,
+  "sha256": "1cc9ab6de25ec667a7c532fb1922a5f0aa6d31f2381ef7752a5e48fe20f30a7d",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: Conte as t\u00e1buas frouxas e examine a pedra de apoio depois da chuva; se as duas mudaram, feche a ponte e avise onde ainda se pode escolher a balsa. Reabra s\u00f3 depois de\u2026. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "c8e823244082dafc",
+  "attempt": 1
+}
