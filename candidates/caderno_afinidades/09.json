@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/09",
+  "scene": "a resting apprentice beside a notebook",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 110.97,
+  "sha256": "f3a52d261b8bbe632f9cf86ddd7883d07059a0bb0027fc0cc8589875799223fe",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a resting apprentice beside a notebook, narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "664622224acaca42",
+  "attempt": 1
+}
