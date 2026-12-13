@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/07",
+  "scene": "a floating sphere of water above a wooden workbench",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 111.26,
+  "sha256": "ef94be3462ee30f92359188c01aba455f2759b58f816c9f8dd4ab66cc7e7cc39",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a floating sphere of water above a wooden workbench, narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "00c8362b439308c0",
+  "attempt": 1
+}
