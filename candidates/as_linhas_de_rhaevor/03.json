@@ -1,0 +1,12 @@
+{
+  "id": "as_linhas_de_rhaevor/03",
+  "scene": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: Todas as fendas da muralha seguiam as mesmas inclina\u00e7\u00f5es, menos a que atravessava o nome de Rhaevor, que continuava pelo piso da capela. Talia marcou uma escala\u2026. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.99,
+  "sha256": "6738a120e4729581ea6211a2d8ed26d6d122256292d521d7b04228e49306fef9",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: Todas as fendas da muralha seguiam as mesmas inclina\u00e7\u00f5es, menos a que atravessava o nome de Rhaevor, que continuava pelo piso da capela. Talia marcou uma escala\u2026. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "2e2e2e2e8e9a9ad4",
+  "attempt": 1
+}
