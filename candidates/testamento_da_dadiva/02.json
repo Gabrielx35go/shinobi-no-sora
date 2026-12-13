@@ -1,0 +1,12 @@
+{
+  "id": "testamento_da_dadiva/02",
+  "scene": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : \u201cO dom \u00e9 divino. O conhecimento \u00e9 conquistado. A escolha \u00e9 mortal.\u201d. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 111.46,
+  "sha256": "bb581a3fbc6d916e5ee2dd3c5c6cd81c6ee6a884cb1f92521b3168826403c087",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : \u201cO dom \u00e9 divino. O conhecimento \u00e9 conquistado. A escolha \u00e9 mortal.\u201d. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "482c3a2e0a9a9ada",
+  "attempt": 1
+}
