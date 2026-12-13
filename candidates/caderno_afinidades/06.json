@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/06",
+  "scene": "a hand hovering over a bowl of water",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 270.42,
+  "sha256": "f7f82b755a415b7c416881e24acf417a9b27fec9766ab9208dbb04c924aa6d37",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a hand hovering over a bowl of water, narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "0c66f561c3d3dbc6",
+  "attempt": 1
+}
