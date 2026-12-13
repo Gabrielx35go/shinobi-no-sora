@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/04",
+  "scene": "a scholarly metaphor of an old stone water well",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 271.26,
+  "sha256": "9345b280eedaf679a08857bc1b689bc725df9e9650064697998d47b0acbc0bb0",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a scholarly metaphor of an old stone water well, narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "6d666565419bdb44",
+  "attempt": 1
+}
