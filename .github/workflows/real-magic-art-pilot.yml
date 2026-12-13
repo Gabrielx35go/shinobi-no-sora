@@ -1,0 +1,61 @@
+name: Real Magic RPG - bounded asset integration pilot
+on:
+  push:
+    branches: [real-magic-art-pipeline]
+    paths:
+      - '.github/workflows/real-magic-art-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: real-magic-art-pilot
+  cancel-in-progress: true
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: true
+      max-parallel: 12
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'openvino-genai>=2025.3,<2027' 'huggingface_hub<2' pillow
+      - run: python tools/real_magic_art_pilot.py --shard ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pilot-candidate-${{ matrix.shard }}
+          path: candidate/
+          if-no-files-found: error
+          retention-days: 7
+  review:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        role: [technical, visual_precheck, editorial_precheck]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pilot-candidate-*
+          path: candidates
+          merge-multiple: true
+      - run: python -m pip install pillow
+      - run: python tools/real_magic_art_pilot.py --review ${{ matrix.role }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pilot-review-${{ matrix.role }}
+          path: review/
+          retention-days: 7
