@@ -1,0 +1,12 @@
+{
+  "id": "a_ultima_lenha/09",
+  "scene": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: A vi\u00fava queimou a tora guardada para o enterro do marido para salvar gente ca\u00edda na neve. Na primavera os viajantes voltaram com lenha e uma t\u00e1bua entalhada com a\u2026. Art direction: Cena ou objeto narrativo, sem texto embutido. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 41.64,
+  "sha256": "5d15bb1479b477f1e90cf957bd7140292d5b08a5d0d5a61baeb92258d39474b0",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: A vi\u00fava queimou a tora guardada para o enterro do marido para salvar gente ca\u00edda na neve. Na primavera os viajantes voltaram com lenha e uma t\u00e1bua entalhada com a\u2026. Art direction: Cena ou objeto narrativo, sem texto embutido. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "cc283b3c1a999ade",
+  "attempt": 1
+}
