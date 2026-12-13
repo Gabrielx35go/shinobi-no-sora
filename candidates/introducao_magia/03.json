@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/03",
+  "scene": "a medieval apprentice resting at a wooden desk with open palms",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.63,
+  "sha256": "fb3bfebd3bcd145217b34fbc6658288a31804106a55b11e6477f6f89ef697108",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a medieval apprentice resting at a wooden desk with open palms, narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "04662725cbdbdbda",
+  "attempt": 1
+}
