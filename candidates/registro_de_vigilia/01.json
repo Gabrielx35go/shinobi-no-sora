@@ -1,0 +1,12 @@
+{
+  "id": "registro_de_vigilia/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : As colunas s\u00e3o de gelo.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.55,
+  "sha256": "4f3fb9d4de8efe5e79b1a51e10a64206e66e2a7d7d30c4d2af0f50465cf2cd35",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : As colunas s\u00e3o de gelo.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "48646264c1d1d8ce",
+  "attempt": 1
+}
