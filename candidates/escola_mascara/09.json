@@ -1,0 +1,12 @@
+{
+  "id": "escola_mascara/09",
+  "scene": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: Corvin Lask, que nunca assinou duas vezes com o mesmo nome, escreve cartas e n\u00e3o um tratado: fintas, poeira, passos ocultos. A M\u00e1scara diz n\u00e3o ter honra a defender.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 42.25,
+  "sha256": "5d3440d862e02ecffd1aeb3b638b402caa54d4c925e7db05209670928a35b405",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: Corvin Lask, que nunca assinou duas vezes com o mesmo nome, escreve cartas e n\u00e3o um tratado: fintas, poeira, passos ocultos. A M\u00e1scara diz n\u00e3o ter honra a defender.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "4c6e3e2e4e929acc",
+  "attempt": 1
+}
