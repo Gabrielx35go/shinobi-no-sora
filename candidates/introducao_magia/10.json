@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/10",
+  "scene": "a student resting beside a classroom window",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 272.27,
+  "sha256": "620dc9805bac3640cc6d0e99e260885138f1663af9d8296e0bbb06f372bcdbad",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a student resting beside a classroom window, narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "6a6a6a6aeaeaeaea",
+  "attempt": 1
+}
