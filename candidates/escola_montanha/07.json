@@ -1,0 +1,12 @@
+{
+  "id": "escola_montanha/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: A Montanha derruba a guarda golpe a golpe e ensina a n\u00e3o recuar: o corpo resiste e n\u00e3o \u00e9 empurrado.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 39.02,
+  "sha256": "04d06d86736a736e1add3d879a505eac7686850fecf5a6eab969ccb64da757f3",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: A Montanha derruba a guarda golpe a golpe e ensina a n\u00e3o recuar: o corpo resiste e n\u00e3o \u00e9 empurrado.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "6820306c48d9d8ec",
+  "attempt": 1
+}
