@@ -1,0 +1,12 @@
+{
+  "id": "seliane_e_os_sete_selos/03",
+  "scene": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: : Por isso se diz que seis pontas guardam sete selos: o s\u00e9timo \u00e9 sempre quem o faz.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.99,
+  "sha256": "e316a93cf4090505b044029c5400f3c4e4da3e7e9ad275858ed1714f97d19e89",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: : Por isso se diz que seis pontas guardam sete selos: o s\u00e9timo \u00e9 sempre quem o faz.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "282c3e2c8a9b9ada",
+  "attempt": 1
+}
