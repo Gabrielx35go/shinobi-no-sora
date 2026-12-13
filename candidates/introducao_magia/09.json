@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/09",
+  "scene": "two leaves lifted by a gentle gust of wind",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 41.94,
+  "sha256": "0385e59799af88ea4c5bbddc8a98df9863e5218f8651a5d91aa9af7a2350b7f9",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "two leaves lifted by a gentle gust of wind, narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "c06020604091f0fc",
+  "attempt": 1
+}
