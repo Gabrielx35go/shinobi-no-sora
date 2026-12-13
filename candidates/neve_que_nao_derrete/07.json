@@ -1,0 +1,12 @@
+{
+  "id": "neve_que_nao_derrete/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : Conhe\u00e7o a neve de cada encosta.. Art direction: Esp\u00e9cime e ambiente do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.62,
+  "sha256": "e30bee8f37ab0b6b2c672554772beaa688c158673f71b7fcfb76898a50ad7cbc",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : Conhe\u00e7o a neve de cada encosta.. Art direction: Esp\u00e9cime e ambiente do trecho. No lettering., narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "4c667064499118f6",
+  "attempt": 1
+}
