@@ -1,0 +1,12 @@
+{
+  "id": "escoramento_de_galerias/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : A pedra avisa uma vez.. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 76.48,
+  "sha256": "c8c4ef1777a710bb728aa46c9e143a5e41d4e5374adbb9d2fa406cb27c17725f",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : A pedra avisa uma vez.. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper, alternate composition close foreground",
+  "fingerprint": "4c666465c9dbd8fe",
+  "attempt": 2
+}
