@@ -3,7 +3,7 @@ import argparse, hashlib, json, time, re
 from pathlib import Path
 from PIL import Image, ImageStat, ImageOps
 
-STYLE="medieval manuscript engraving, black ink woodcut, delicate cross hatching and stippling, pale aged parchment, generous margins, no typography"
+STYLE="secular historical woodcut illustration, black ink linework, crosshatching, plain aged paper background, single clear subject, picture only"
 def entries(path):
     data=json.loads(Path(path).read_text())
     assert isinstance(data,list) and data
@@ -26,7 +26,7 @@ def generate(a):
         png=out.with_suffix(".png")
         prompt=row["scene"]+", "+STYLE
         t=time.monotonic()
-        result=pipe.generate(prompt,width=512,height=512,num_inference_steps=16,guidance_scale=7.0)
+        result=pipe.generate(prompt,negative_prompt="cross, crucifix, church, religious icon, lettering, typography, text, manuscript page, watermark, border, collage",width=512,height=512,num_inference_steps=24,guidance_scale=7.0)
         img=Image.fromarray(result.data[0]).convert("RGB")
         # Normalize into approved monochrome ink / aged paper palette.
         img=ImageOps.colorize(img.convert("L"),black="#1d1915",white="#f5e5bd")
@@ -53,11 +53,11 @@ def review(a):
             score=float(im.size==(512,512) and digest==meta["sha256"] and digest not in seen and ImageStat.Stat(im.convert("L")).stddev[0]>8)
             seen.add(digest)
         else:
-            labels=[row["scene"],"unrelated abstract pattern","unrelated modern photograph"] if a.role=="editorial" else ["medieval black ink woodcut engraving on parchment","modern color photograph","bright cartoon illustration"]
+            labels=[row["scene"],"a religious cross or crucifix on parchment","a page filled with handwritten letters","a generic medieval scholar without the requested object","an unrelated medieval landscape"] if a.role=="editorial" else ["secular black ink woodcut illustration on plain aged paper","religious manuscript with crosses","page of handwritten text","modern color photograph","bright cartoon illustration"]
             with torch.inference_mode():
                 result=model(**processor(text=labels,images=im,return_tensors="pt",padding=True))
                 score=float(result.logits_per_image.softmax(dim=1)[0,0])
-        report.append({"id":row["id"],"role":a.role,"score":round(score,4),"precheck_pass":score>=(1 if a.role=="technical" else .65),"requires_final_review":True})
+        report.append({"id":row["id"],"role":a.role,"score":round(score,4),"precheck_pass":score>=(1 if a.role=="technical" else .65),"requires_final_review":True,"score_kind":"relative_softmax_not_probability_of_correctness"})
     out=Path("review");out.mkdir(exist_ok=True)
     (out/f"{a.role}.json").write_text(json.dumps(report,indent=2))
 if __name__=="__main__":
