@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/01",
+  "scene": "a medieval scholar teaching apprentices in a stone classroom",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 39.36,
+  "sha256": "a5d56c924b6b4cbcf1e6f7c17324bd45e009497c2ee50ecf1d0a8e9f517865b5",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a medieval scholar teaching apprentices in a stone classroom, narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "6c663664d3dbdbda",
+  "attempt": 1
+}
