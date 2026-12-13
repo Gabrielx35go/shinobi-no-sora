@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/02",
+  "scene": "a folded receipt held down by a small pebble on a dock",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 270.65,
+  "sha256": "61a8d509e0f1dd65ba0c7636f36c5741bb13f4d7ef9e7816360d55f079f5361e",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a folded receipt held down by a small pebble on a dock, narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "446460604090d8f6",
+  "attempt": 1
+}
