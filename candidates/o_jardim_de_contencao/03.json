@@ -1,0 +1,12 @@
+{
+  "id": "o_jardim_de_contencao/03",
+  "scene": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: : Um jardim de conten\u00e7\u00e3o \u00e9 um jardim antes de ser uma defesa.. Art direction: Prancha de estudo e energia ficcional; sem s\u00edmbolos reais. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.52,
+  "sha256": "3c3e49c72c6397080c00abe3a704a15f437b3bee99757647b0b772cb119d2dcb",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: : Um jardim de conten\u00e7\u00e3o \u00e9 um jardim antes de ser uma defesa.. Art direction: Prancha de estudo e energia ficcional; sem s\u00edmbolos reais. No lettering., narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "6c6624244999d8d2",
+  "attempt": 1
+}
