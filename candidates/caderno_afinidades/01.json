@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/01",
+  "scene": "a medieval ferryman beside a wooden boat",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.17,
+  "sha256": "3c78df3d1e09664713c557d98260367a8ffd479e5627a3fa859256bc486add24",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a medieval ferryman beside a wooden boat, narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "4040383fcb899ad2",
+  "attempt": 1
+}
