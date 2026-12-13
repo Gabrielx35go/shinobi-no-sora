@@ -4,6 +4,23 @@ from pathlib import Path
 from PIL import Image, ImageStat, ImageOps
 
 STYLE="secular historical woodcut illustration, black ink linework, crosshatching, plain aged paper background, single clear subject, picture only"
+VERSION="art-v2"
+def direction(row):
+    scene=row["scene"]
+    key=(row["id"]+" "+scene).lower()
+    modes=[
+      (r"magic|mana|spell|rune|arcane|element|ritual","arcane diagram, elemental energy, geometric sigils"),
+      (r"beast|creature|monster|dragon|animal","naturalist specimen plate, distinctive creature anatomy"),
+      (r"sword|combat|weapon|blade|martial","dynamic martial illustration, clear body posture"),
+      (r"divine|god|temple|relig|sacred|cleric","mythic sacred illustration, symbolic ritual objects"),
+      (r"map|travel|explor|route|geograph","explorer field sketch, distinctive landmarks")]
+    mode=next((v for k,v in modes if re.search(k,key)),"narrative fantasy engraving, specific foreground action")
+    views=["close-up detail","wide environmental view","three-quarter perspective","low angle","overhead view"]
+    view=views[int(hashlib.sha256(row["id"].encode()).hexdigest(),16)%len(views)]
+    return f"{scene}, {mode}, {view}, fantasy ink engraving on ivory paper"
+def fingerprint(im):
+    p=list(im.convert("L").resize((9,8),Image.Resampling.LANCZOS).getdata())
+    return sum((p[y*9+x]>p[y*9+x+1])<<(y*8+x) for y in range(8) for x in range(8))
 def entries(path):
     data=json.loads(Path(path).read_text())
     assert isinstance(data,list) and data
@@ -22,7 +39,7 @@ def generate(a):
         try:
             png=p.with_suffix(".png")
             m=json.loads(p.with_suffix(".json").read_text())
-            return m["scene"]==row["scene"] and m["sha256"]==hashlib.sha256(png.read_bytes()).hexdigest()
+            return m.get("version")==VERSION and m["scene"]==row["scene"] and m["sha256"]==hashlib.sha256(png.read_bytes()).hexdigest()
         except (OSError, ValueError, KeyError): return False
     tasks=[row for row in tasks if not valid(row)]
     if not tasks: return
@@ -32,14 +49,27 @@ def generate(a):
         out=Path("candidates")/row["id"]
         out.parent.mkdir(parents=True,exist_ok=True)
         png=out.with_suffix(".png")
-        prompt=row["scene"]+", "+STYLE
+        prompt=direction(row)
         t=time.monotonic()
-        result=pipe.generate(prompt,negative_prompt="cross, crucifix, church, religious icon, lettering, typography, text, manuscript page, watermark, border, collage",width=512,height=512,num_inference_steps=24,guidance_scale=7.0)
-        img=Image.fromarray(result.data[0]).convert("RGB")
+        for attempt in range(3):
+            result=pipe.generate(prompt,negative_prompt="generic medieval landscape, lettering, typography, watermark, collage",width=512,height=512,num_inference_steps=24,guidance_scale=7.0)
+            img=Image.fromarray(result.data[0]).convert("RGB")
+            fp=fingerprint(img)
+            prior=[]
+            for f in Path("candidates").rglob("*.json"):
+                try:
+                    md=json.loads(f.read_text())
+                    if md.get("id")!=row["id"] and md.get("version")==VERSION: prior.append(int(md["fingerprint"],16))
+                except (OSError,ValueError,KeyError): pass
+            if ImageStat.Stat(img.convert("L")).stddev[0]>8 and all((fp^v).bit_count()>8 for v in prior): break
+            prompt=direction(row)+", alternate composition "+["close foreground","isolated subject","dramatic perspective"][attempt]
+        else:
+            print("Rejected after three attempts:",row["id"],flush=True)
+            continue
         # Normalize into approved monochrome ink / aged paper palette.
         img=ImageOps.colorize(img.convert("L"),black="#1d1915",white="#f5e5bd")
         img.save(png,optimize=True)
-        out.with_suffix(".json").write_text(json.dumps({"id":row["id"],"scene":row["scene"],"model":"OpenVINO/stable-diffusion-v1-5-int8-ov","seconds":round(time.monotonic()-t,2),"sha256":hashlib.sha256(png.read_bytes()).hexdigest(),"status":"candidate"},indent=2))
+        out.with_suffix(".json").write_text(json.dumps({"id":row["id"],"scene":row["scene"],"model":"OpenVINO/stable-diffusion-v1-5-int8-ov","seconds":round(time.monotonic()-t,2),"sha256":hashlib.sha256(png.read_bytes()).hexdigest(),"status":"candidate","version":VERSION,"prompt":prompt,"fingerprint":format(fp,"016x"),"attempt":attempt+1},indent=2))
         if os.environ.get("ART_CHECKPOINT")=="1":
             subprocess.run(["git","add",str(png),str(out.with_suffix(".json"))],check=True)
             subprocess.run(["git","commit","-m","Art checkpoint "+row["id"]],check=True)
@@ -51,6 +81,7 @@ def review(a):
     tasks=entries(a.manifest)
     report=[]
     seen=set()
+    fingerprints=[]
     if a.role!="technical":
         import torch
         from transformers import CLIPModel, CLIPProcessor
@@ -66,9 +97,12 @@ def review(a):
         digest=hashlib.sha256(png.read_bytes()).hexdigest()
         if a.role=="technical":
             score=float(im.size==(512,512) and digest==meta["sha256"] and digest not in seen and ImageStat.Stat(im.convert("L")).stddev[0]>8)
+            fp=fingerprint(im)
+            score*=float(all((fp^v).bit_count()>8 for v in fingerprints))
+            fingerprints.append(fp)
             seen.add(digest)
         else:
-            labels=[row["scene"],"a religious cross or crucifix on parchment","a page filled with handwritten letters","a generic medieval scholar without the requested object","an unrelated medieval landscape"] if a.role=="editorial" else ["secular black ink woodcut illustration on plain aged paper","religious manuscript with crosses","page of handwritten text","modern color photograph","bright cartoon illustration"]
+            labels=[row["scene"],"a religious cross or crucifix on parchment","a page filled with handwritten letters","a generic medieval scholar without the requested object","an unrelated medieval landscape"] if a.role=="editorial" else [direction(row),"generic medieval castle or bridge landscape","page of handwritten text","modern color photograph","bright cartoon illustration"]
             with torch.inference_mode():
                 result=model(**processor(text=labels,images=im,return_tensors="pt",padding=True))
                 score=float(result.logits_per_image.softmax(dim=1)[0,0])
