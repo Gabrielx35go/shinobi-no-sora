@@ -1,0 +1,12 @@
+{
+  "id": "primeira_forma/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: Mestre Ilyan aprendeu por meses apenas a ficar de p\u00e9. A Primeira Forma come\u00e7a antes do ataque: equil\u00edbrio, leitura da dist\u00e2ncia e nenhum movimento desperdi\u00e7ado. Ele\u2026. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.83,
+  "sha256": "1f0f74c68f9fbb23ad0094283f891e8b82a3ecf5adac2b9b9c2c7da7cfc616fe",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: Mestre Ilyan aprendeu por meses apenas a ficar de p\u00e9. A Primeira Forma come\u00e7a antes do ataque: equil\u00edbrio, leitura da dist\u00e2ncia e nenhum movimento desperdi\u00e7ado. Ele\u2026. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "6c242026c0d2dacc",
+  "attempt": 1
+}
