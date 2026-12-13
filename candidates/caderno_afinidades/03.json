@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/03",
+  "scene": "a medieval apprentice warming a bowl of soup with subtle fictional magic",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 39.87,
+  "sha256": "e03cfc4b4564bf464d3df352ff1554fae1c31a1c9f85d90dfbc8a9d889a561ce",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a medieval apprentice warming a bowl of soup with subtle fictional magic, arcane diagram, elemental energy, geometric sigils, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "4c86236e4a9b9ada",
+  "attempt": 1
+}
