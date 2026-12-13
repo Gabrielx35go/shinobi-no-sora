@@ -1,0 +1,12 @@
+{
+  "id": "argila_e_chuva/03",
+  "scene": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: Das argilas de tr\u00eas campos, a que secava r\u00e1pido serviu para selar rachaduras, a que quebrava no forno virou piso e a que soltava \u00e1gua regou mudas.. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 42.98,
+  "sha256": "472f26d96782ca24225088799c9d49f7feeee8deb0231351d7e3ad1e39c9340e",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: Das argilas de tr\u00eas campos, a que secava r\u00e1pido serviu para selar rachaduras, a que quebrava no forno virou piso e a que soltava \u00e1gua regou mudas.. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "18383a2c98989ad8",
+  "attempt": 1
+}
