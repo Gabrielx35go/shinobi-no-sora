@@ -1,0 +1,12 @@
+{
+  "id": "escola_centelha/05",
+  "scene": "Medieval fantasy, side view of the narrative event. Depict only details supported by this literary excerpt: Kaedra Vonn compara a espada ao ferro em brasa: s\u00f3 aceita ordens enquanto est\u00e1 quente. As cinco formas da Centelha foram feitas para correr uma depois da outra.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 40.84,
+  "sha256": "f6f0bfadfce2f8200be0c0212b7e6611a5bb162390381b1abefcbd511df72c52",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, side view of the narrative event. Depict only details supported by this literary excerpt: Kaedra Vonn compara a espada ao ferro em brasa: s\u00f3 aceita ordens enquanto est\u00e1 quente. As cinco formas da Centelha foram feitas para correr uma depois da outra.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "48603234489898dc",
+  "attempt": 1
+}
