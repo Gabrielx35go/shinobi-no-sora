@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/06",
+  "scene": "an open palm holding a tiny floating flame",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 110.41,
+  "sha256": "4dd7b74b39b53b3aef3fb2a61a6f3c7ba019c0f48e928c8fd9351fae25379922",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "an open palm holding a tiny floating flame, narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "6060302888d29808",
+  "attempt": 1
+}
