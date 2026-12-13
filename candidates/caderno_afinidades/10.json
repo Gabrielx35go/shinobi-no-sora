@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/10",
+  "scene": "two small spheres of different fictional elements hovering separately",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 110.03,
+  "sha256": "33f8112e0c33017e197c02bc9b800ae649562565ff7eb336a13e51408554ed50",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "two small spheres of different fictional elements hovering separately, arcane diagram, elemental energy, geometric sigils, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "008c322a0ac30b14",
+  "attempt": 1
+}
