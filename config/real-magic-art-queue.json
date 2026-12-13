@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "project": "Real Magic RPG",
+  "target_images": 1200,
+  "target_books": 120,
+  "illustration": {
+    "max_parallel": 12,
+    "width": 512,
+    "height": 512
+  },
+  "review": {
+    "max_parallel": 3,
+    "roles": [
+      "editorial_fidelity",
+      "visual_quality",
+      "technical_validation"
+    ],
+    "reject_action": "return_to_generation_queue",
+    "approval_requires_all": true
+  },
+  "production": {
+    "enabled": false,
+    "backend": null,
+    "reason": "Select an authorized production compute backend before mass generation; GitHub-hosted Actions reserved for bounded development and testing."
+  },
+  "privacy": {
+    "publish_private_source_text": false
+  },
+  "cost": {
+    "paid_usage_authorized": false
+  }
+}
