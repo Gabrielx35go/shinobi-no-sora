@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/08",
+  "scene": "a loose feather rising in a gentle breeze",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 111.62,
+  "sha256": "eb94ee984737421b0b34ba8d745238a3a4b8c47dea7894a9a0c1fea72bfd90c2",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a loose feather rising in a gentle breeze, narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "00c030380cc198cc",
+  "attempt": 1
+}
