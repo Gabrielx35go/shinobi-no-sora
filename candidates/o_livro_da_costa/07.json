@@ -1,0 +1,12 @@
+{
+  "id": "o_livro_da_costa/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : \u2014 Deixem esse lado sem pedra \u2014 disse.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.62,
+  "sha256": "aebf5c404a0e2f3ce8ca0e7a587fae3bf3fae44cedac484ff9ba0300ecffca2e",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : \u2014 Deixem esse lado sem pedra \u2014 disse.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "68642064c8dbd8d4",
+  "attempt": 1
+}
