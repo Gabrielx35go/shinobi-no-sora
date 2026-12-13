@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/04",
+  "scene": "two travelers speaking beside a riverside landing",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 58.93,
+  "sha256": "033ae94a4f54dbe6fcd5f6bdf79f34d9197c54002f8add2e6aa5d3a783d302ed",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "two travelers speaking beside a riverside landing, explorer field sketch, distinctive landmarks, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "666420204093d0f4",
+  "attempt": 1
+}
