@@ -13,7 +13,7 @@ concurrency:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 360
     strategy:
       fail-fast: false
       max-parallel: 12
@@ -25,17 +25,17 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install 'openvino-genai>=2025.3,<2027' 'huggingface_hub<2' pillow
-      - run: python tools/real_magic_art_batch.py --manifest config/real-magic-art-first-books.json --shard ${{ matrix.shard }}
+      - run: python tools/real_magic_art_batch.py --manifest config/real-magic-art-all-books.json --shard ${{ matrix.shard }}
       - uses: actions/upload-artifact@v4
         with:
           name: book-candidates-${{ matrix.shard }}
           path: candidates/
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 90
   review:
     needs: generate
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 360
     strategy:
       fail-fast: false
       max-parallel: 3
@@ -56,10 +56,10 @@ jobs:
         run: |
           python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install transformers==4.51.3
-      - run: python tools/real_magic_art_batch.py --manifest config/real-magic-art-first-books.json --role ${{ matrix.role }}
+      - run: python tools/real_magic_art_batch.py --manifest config/real-magic-art-all-books.json --role ${{ matrix.role }}
       - uses: actions/upload-artifact@v4
         with:
           name: book-review-${{ matrix.role }}
           path: review/
           if-no-files-found: error
-          retention-days: 7
+          retention-days: 90
