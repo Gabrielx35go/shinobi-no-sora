@@ -1,0 +1,12 @@
+{
+  "id": "cantos_do_exodo/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : Ningu\u00e9m sabe o que veio antes:. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.32,
+  "sha256": "b5872760de956710b9eca576b1a662a746e767207398205e9b575d6aac5589fa",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : Ningu\u00e9m sabe o que veio antes:. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "cce63264c0d9d8f6",
+  "attempt": 1
+}
