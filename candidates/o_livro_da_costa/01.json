@@ -1,0 +1,12 @@
+{
+  "id": "o_livro_da_costa/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : \u2014 Deixem esse lado sem pedra \u2014 disse.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 41.01,
+  "sha256": "d8ef3be2d607aa458d3a2f432d2791f546600c49f783c4f5b8c8714c0591a98a",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : \u2014 Deixem esse lado sem pedra \u2014 disse.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "cc662064c2d1d8de",
+  "attempt": 1
+}
