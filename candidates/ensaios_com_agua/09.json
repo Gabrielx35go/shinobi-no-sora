@@ -1,0 +1,12 @@
+{
+  "id": "ensaios_com_agua/09",
+  "scene": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: : Uma esfera que cai a dois passos \u00e9 uma esfera.. Art direction: Prancha de estudo e energia ficcional; sem s\u00edmbolos reais. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.21,
+  "sha256": "82d7457a7b7afce882af904cedba3d1e939b8258fca7d3fe2c185b18e0a9383e",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: : Uma esfera que cai a dois passos \u00e9 uma esfera.. Art direction: Prancha de estudo e energia ficcional; sem s\u00edmbolos reais. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "4866256ccb9998d6",
+  "attempt": 1
+}
