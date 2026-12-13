@@ -1,0 +1,12 @@
+{
+  "id": "o_patio_das_sete_escolas/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : Nenhuma \u00e9 melhor.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 39.05,
+  "sha256": "705ba9495849f6d2b0b80cd22beebc2ebb83cb0c3cc0b084e76fec1ba664793c",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : Nenhuma \u00e9 melhor.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "6c6624644bdbdacc",
+  "attempt": 1
+}
