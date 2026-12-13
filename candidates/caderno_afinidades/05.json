@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/05",
+  "scene": "a scholar writing observations at a wooden worktable",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.86,
+  "sha256": "079b33f834ebcff79e28bae5bd00901f509bb681f82190480b54c5be48d55384",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a scholar writing observations at a wooden worktable, narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "646633695393d978",
+  "attempt": 1
+}
