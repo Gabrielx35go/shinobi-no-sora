@@ -1,0 +1,12 @@
+{
+  "id": "caderno_afinidades/07",
+  "scene": "grains of sand on an open palm",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 41.46,
+  "sha256": "ac6cfde6ef3924ac6a81e320a96f000ac72bd7ea2403b974e6073911af420981",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "grains of sand on an open palm, narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "0000326e42c100c0",
+  "attempt": 1
+}
