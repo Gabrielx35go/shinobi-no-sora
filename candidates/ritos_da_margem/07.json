@@ -1,0 +1,12 @@
+{
+  "id": "ritos_da_margem/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : N\u00e3o h\u00e1 press\u00e1gio.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 78.65,
+  "sha256": "bc04dddbaef3543f198f107f3572b7348d7073d621ed202462bb4504fe2b244b",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: : N\u00e3o h\u00e1 press\u00e1gio.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper, alternate composition close foreground",
+  "fingerprint": "68642064c3d9d8de",
+  "attempt": 2
+}
