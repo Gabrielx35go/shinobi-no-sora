@@ -1,0 +1,12 @@
+{
+  "id": "o_jejum_de_quarenta_dias/09",
+  "scene": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: : A Fome n\u00e3o teme fogo.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 39.62,
+  "sha256": "edb81ad70761ac2c29a565b4e72e322733dcc124498bde9cbaee9cecc09ed8cc",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of a relevant gesture. Depict only details supported by this literary excerpt: : A Fome n\u00e3o teme fogo.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, three-quarter perspective, fantasy ink engraving on ivory paper",
+  "fingerprint": "6c662724cb91dad8",
+  "attempt": 1
+}
