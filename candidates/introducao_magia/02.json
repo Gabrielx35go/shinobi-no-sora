@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/02",
+  "scene": "a quiet landscape with streams of fictional luminous energy flowing through the countryside",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 59.19,
+  "sha256": "0f057422c66d6d0653b10fa5edfce297739717097df3eb0441c22fbff0dfa97c",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a quiet landscape with streams of fictional luminous energy flowing through the countryside, narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "cce0e01c80d3f0f4",
+  "attempt": 1
+}
