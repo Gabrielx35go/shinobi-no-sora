@@ -1,5 +1,5 @@
 """Reusable book-art generation worker; one model load per shard."""
-import argparse, hashlib, json, time, re
+import argparse, hashlib, json, time, re, subprocess, os
 from pathlib import Path
 from PIL import Image, ImageStat, ImageOps
 
@@ -17,6 +17,14 @@ def generate(a):
     import openvino_genai
     from huggingface_hub import snapshot_download
     tasks=entries(a.manifest)[a.shard::a.shards]
+    def valid(row):
+        p=Path("candidates")/row["id"]
+        try:
+            png=p.with_suffix(".png")
+            m=json.loads(p.with_suffix(".json").read_text())
+            return m["scene"]==row["scene"] and m["sha256"]==hashlib.sha256(png.read_bytes()).hexdigest()
+        except (OSError, ValueError, KeyError): return False
+    tasks=[row for row in tasks if not valid(row)]
     if not tasks: return
     path=snapshot_download("OpenVINO/stable-diffusion-v1-5-int8-ov",local_dir="model",allow_patterns=["*.xml","*.bin","*.json","*.txt","*.model"])
     pipe=openvino_genai.Text2ImagePipeline(path,"CPU")
@@ -32,6 +40,13 @@ def generate(a):
         img=ImageOps.colorize(img.convert("L"),black="#1d1915",white="#f5e5bd")
         img.save(png,optimize=True)
         out.with_suffix(".json").write_text(json.dumps({"id":row["id"],"scene":row["scene"],"model":"OpenVINO/stable-diffusion-v1-5-int8-ov","seconds":round(time.monotonic()-t,2),"sha256":hashlib.sha256(png.read_bytes()).hexdigest(),"status":"candidate"},indent=2))
+        if os.environ.get("ART_CHECKPOINT")=="1":
+            subprocess.run(["git","add",str(png),str(out.with_suffix(".json"))],check=True)
+            subprocess.run(["git","commit","-m","Art checkpoint "+row["id"]],check=True)
+            for attempt in range(20):
+                if subprocess.run(["git","pull","--rebase","origin","real-magic-art-pipeline"]).returncode==0 and subprocess.run(["git","push","origin","HEAD:real-magic-art-pipeline"]).returncode==0: break
+                time.sleep(3+attempt)
+            else: raise RuntimeError("Checkpoint push failed")
 def review(a):
     tasks=entries(a.manifest)
     report=[]
