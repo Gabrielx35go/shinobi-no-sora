@@ -1,0 +1,32 @@
+name: Real Magic RPG - art pipeline smoke test
+on:
+  push:
+    branches: [real-magic-art-pipeline]
+    paths:
+      - 'tools/real_magic_art_smoke.py'
+      - '.github/workflows/real-magic-art-smoke.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: real-magic-art-smoke
+  cancel-in-progress: true
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: python -m pip install 'openvino-genai>=2025.3,<2027' 'huggingface_hub<2' pillow
+      - name: Generate and validate one generic illustration
+        run: python tools/real_magic_art_smoke.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: real-magic-art-smoke
+          path: art-smoke-output/
+          if-no-files-found: error
+          retention-days: 7
