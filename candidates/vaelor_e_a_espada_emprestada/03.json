@@ -1,0 +1,12 @@
+{
+  "id": "vaelor_e_a_espada_emprestada/03",
+  "scene": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: Na lenda contada nos p\u00e1tios de Saranthe, Vaelor empresta a espada a quem queria cortar a montanha e pergunta onde poria a pedra depois. O rapaz usa o couro da espada\u2026. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 40.27,
+  "sha256": "5f30deedcd4cf03fc6fdc4e8fb426962f739f743b5985321060b8679120fd949",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: Na lenda contada nos p\u00e1tios de Saranthe, Vaelor empresta a espada a quem queria cortar a montanha e pergunta onde poria a pedra depois. O rapaz usa o couro da espada\u2026. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "282c383c1a989ad0",
+  "attempt": 1
+}
