@@ -1,0 +1,12 @@
+{
+  "id": "introducao_magia/05",
+  "scene": "a scholar holding a small glowing sphere of fictional magic",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 40.97,
+  "sha256": "c1e9ada6be3a0983343fa6290f845467b3b65befe3e4a752302fc21d469bcbc0",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "a scholar holding a small glowing sphere of fictional magic, arcane diagram, elemental energy, geometric sigils, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "4c06324a4a92ca72",
+  "attempt": 1
+}
