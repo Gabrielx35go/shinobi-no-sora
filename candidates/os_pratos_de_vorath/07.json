@@ -1,0 +1,12 @@
+{
+  "id": "os_pratos_de_vorath/07",
+  "scene": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: Os vizinhos diziam que Vorath comera tudo da casa abandonada. Debaixo da mesa havia a ordem de partida e a data de uma entrega prometida, que s\u00f3 chegou depois que a\u2026. Art direction: Cena de testemunho ou registro visual. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 41.66,
+  "sha256": "fa138611a14f050ebd66f3ecc77bbbab31e11877dab4787c0b9e78df50de6a23",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, quiet aftermath of the event. Depict only details supported by this literary excerpt: Os vizinhos diziam que Vorath comera tudo da casa abandonada. Debaixo da mesa havia a ordem de partida e a data de uma entrega prometida, que s\u00f3 chegou depois que a\u2026. Art direction: Cena de testemunho ou registro visual. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "c8e0346c48991aee",
+  "attempt": 1
+}
