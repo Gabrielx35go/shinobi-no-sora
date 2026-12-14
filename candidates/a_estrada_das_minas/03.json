@@ -1,0 +1,12 @@
+{
+  "id": "a_estrada_das_minas/03",
+  "scene": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: : Todo povoado que tem mina vive dela e morre um pouco com ela.. Art direction: Paisagem e objetos da jornada; sem coordenadas de mist\u00e9rios. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.12,
+  "sha256": "7f2ea3489571613473c47ed76fad38c20df00c4adf383ebe8cac4e86d6c20364",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, character interacting with the central object. Depict only details supported by this literary excerpt: : Todo povoado que tem mina vive dela e morre um pouco com ela.. Art direction: Paisagem e objetos da jornada; sem coordenadas de mist\u00e9rios. No lettering., narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "7c663024999998de",
+  "attempt": 1
+}
