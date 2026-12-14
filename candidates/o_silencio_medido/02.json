@@ -1,0 +1,12 @@
+{
+  "id": "o_silencio_medido/02",
+  "scene": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : N\u00e3o posso dizer que \u00e9 o Sil\u00eancio.. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 57.17,
+  "sha256": "72d41b7042017b3fcdef61971405325c095d438a022cbd8aaed80d9d2851b2c1",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : N\u00e3o posso dizer que \u00e9 o Sil\u00eancio.. Art direction: Observa\u00e7\u00e3o, instrumento ou material do trecho. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "4c6e26260a999ade",
+  "attempt": 1
+}
