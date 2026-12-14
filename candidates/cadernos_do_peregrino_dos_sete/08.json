@@ -1,0 +1,12 @@
+{
+  "id": "cadernos_do_peregrino_dos_sete/08",
+  "scene": "Medieval fantasy, alternate composition of the central scene. Depict only details supported by this literary excerpt: : O que muda de uma para outra \u00e9 o material, e o material conta uma hist\u00f3ria, se voc\u00ea quiser ouvir.. Art direction: Paisagem e objetos da jornada; sem coordenadas de mist\u00e9rios. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 57.14,
+  "sha256": "315fff6106c057891a458952e70d93b4eba2f5d9d50f9d7ff65f4da09681d136",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, alternate composition of the central scene. Depict only details supported by this literary excerpt: : O que muda de uma para outra \u00e9 o material, e o material conta uma hist\u00f3ria, se voc\u00ea quiser ouvir.. Art direction: Paisagem e objetos da jornada; sem coordenadas de mist\u00e9rios. No lettering., narrative fantasy engraving, specific foreground action, low angle, fantasy ink engraving on ivory paper",
+  "fingerprint": "d8c0206c4090d8cc",
+  "attempt": 1
+}
