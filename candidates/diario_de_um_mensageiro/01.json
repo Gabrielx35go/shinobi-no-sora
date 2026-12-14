@@ -1,0 +1,12 @@
+{
+  "id": "diario_de_um_mensageiro/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : Quem diz que mensageiro s\u00f3 carrega papel nunca foi mensageiro.. Art direction: Paisagem e objetos da jornada; sem coordenadas de mist\u00e9rios. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 38.3,
+  "sha256": "85b051b0ca7d57ea8262c40103e9e570c02508cb15f75ef78dc0007c08c58079",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : Quem diz que mensageiro s\u00f3 carrega papel nunca foi mensageiro.. Art direction: Paisagem e objetos da jornada; sem coordenadas de mist\u00e9rios. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "cce06064c0c3d8fc",
+  "attempt": 1
+}
