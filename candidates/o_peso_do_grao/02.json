@@ -1,0 +1,12 @@
+{
+  "id": "o_peso_do_grao/02",
+  "scene": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : Ele tem peso.. Art direction: Prancha de estudo e energia ficcional; sem s\u00edmbolos reais. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 56.39,
+  "sha256": "90880af5607b98f92d744f390031c3c451741724915154d3a6c999512a985c08",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : Ele tem peso.. Art direction: Prancha de estudo e energia ficcional; sem s\u00edmbolos reais. No lettering., narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "4c6676248b9b9af2",
+  "attempt": 1
+}
