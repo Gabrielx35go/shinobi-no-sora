@@ -1,0 +1,12 @@
+{
+  "id": "os_quatro_pactos/04",
+  "scene": "Medieval fantasy, environmental detail. Depict only details supported by this literary excerpt: : Todos j\u00e1 tentaram.. Art direction: Cena de testemunho ou registro visual. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 113.62,
+  "sha256": "aca6ac9c1a07006df48eba8335a5c828291e47d1006636505ce3eb698c6b77f8",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, environmental detail. Depict only details supported by this literary excerpt: : Todos j\u00e1 tentaram.. Art direction: Cena de testemunho ou registro visual. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper, alternate composition close foreground",
+  "fingerprint": "4864326c42919ad6",
+  "attempt": 2
+}
