@@ -1,0 +1,12 @@
+{
+  "id": "manual_da_guarnicao_de_fronteira/08",
+  "scene": "Medieval fantasy, alternate composition of the central scene. Depict only details supported by this literary excerpt: : A borda n\u00e3o \u00e9 muralha.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 110.2,
+  "sha256": "59deddcfc371836ca07046e7264a5e06369659412edc188e8a8e52bff4ea115f",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, alternate composition of the central scene. Depict only details supported by this literary excerpt: : A borda n\u00e3o \u00e9 muralha.. Art direction: Prancha de equipamento ou movimento narrativo. No lettering., narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper",
+  "fingerprint": "246620644a9998fc",
+  "attempt": 1
+}
