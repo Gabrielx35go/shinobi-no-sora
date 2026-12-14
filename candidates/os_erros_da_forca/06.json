@@ -1,0 +1,12 @@
+{
+  "id": "os_erros_da_forca/06",
+  "scene": "Medieval fantasy, foreground study of relevant materials. Depict only details supported by this literary excerpt: : Neste livro est\u00e3o os casos em que erramos.. Art direction: Cena de testemunho ou registro visual. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 55.77,
+  "sha256": "aba9c4c40c81edcdb771d2f7a51c354784f7405e8eb223286265c3f4f980a88d",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, foreground study of relevant materials. Depict only details supported by this literary excerpt: : Neste livro est\u00e3o os casos em que erramos.. Art direction: Cena de testemunho ou registro visual. No lettering., narrative fantasy engraving, specific foreground action, close-up detail, fantasy ink engraving on ivory paper",
+  "fingerprint": "84e6326c41939ada",
+  "attempt": 1
+}
