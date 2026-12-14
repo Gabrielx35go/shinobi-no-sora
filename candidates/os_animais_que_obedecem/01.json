@@ -1,0 +1,12 @@
+{
+  "id": "os_animais_que_obedecem/01",
+  "scene": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : N\u00e3o encontrei nada disso.. Art direction: Esp\u00e9cime e ambiente do trecho. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 89.6,
+  "sha256": "3be9375c723149707bd13a8885620d97667cabcf8f9494904be21fad2d3732c1",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, wide establishing scene. Depict only details supported by this literary excerpt: : N\u00e3o encontrei nada disso.. Art direction: Esp\u00e9cime e ambiente do trecho. No lettering., narrative fantasy engraving, specific foreground action, wide environmental view, fantasy ink engraving on ivory paper, alternate composition close foreground",
+  "fingerprint": "4ce4300cc091d8fe",
+  "attempt": 2
+}
