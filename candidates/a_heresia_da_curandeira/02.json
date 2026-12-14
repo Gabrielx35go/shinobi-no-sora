@@ -1,0 +1,12 @@
+{
+  "id": "a_heresia_da_curandeira/02",
+  "scene": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : Quem raspa uma palavra num arquivo sabe o que est\u00e1 fazendo.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering.",
+  "model": "OpenVINO/stable-diffusion-v1-5-int8-ov",
+  "seconds": 111.13,
+  "sha256": "2061b40fff16bb025378289c61deefa061502c20f8d94a8ef15115722bb5b586",
+  "status": "candidate",
+  "version": "art-v2",
+  "prompt": "Medieval fantasy, close view of the central object. Depict only details supported by this literary excerpt: : Quem raspa uma palavra num arquivo sabe o que est\u00e1 fazendo.. Art direction: Cena hist\u00f3rica ou arquitetura; n\u00e3o representar ritos reproduz\u00edveis. No lettering., narrative fantasy engraving, specific foreground action, overhead view, fantasy ink engraving on ivory paper",
+  "fingerprint": "486c242c4adada46",
+  "attempt": 1
+}
